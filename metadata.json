@@ -1,0 +1,6 @@
+{
+  "name": "EasyBazaar",
+  "description": "Simple local item request and nearby shopkeeper matching platform with instant admin approval, WhatsApp channel sharing, and real-time order alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
